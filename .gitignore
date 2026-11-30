@@ -1,0 +1,14 @@
+# dependencies and builds
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+# test artefacts
+screenshots/
+# local Vercel link and environment files (never commit credentials)
+.vercel/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
